@@ -1,0 +1,2 @@
+* [https://bitbucket.org/accelecon/modemmanager/wiki/PantechUML295](https://bitbucket.org/accelecon/modemmanager/wiki/PantechUML295)
+* [http://www.proxicast.com/AbsoluteFM/afmviewfaq.aspx?faqid=272](http://www.proxicast.com/AbsoluteFM/afmviewfaq.aspx?faqid=272)
