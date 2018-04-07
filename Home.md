@@ -1,12 +1,32 @@
 Welcome to the Pantech-UML295 wiki!
 
-Default Administrative Page: [http://192.168.32.2/](http://192.168.32.2/)
+
+
+
+Networking Information
+* LAN (via USB)
+* * IPv4
+* * * IPv4 Network Address:192.168.32.0
+* * * IPv4 Netmask:255.255.255.0
+* * * IPv4 CIDR Notation: 192.168.32.2/24
+* * * IPv4 DNS1:Received from carrier
+* * * IPv4 DNS2:Received from Carrier
+* * IPv6 ?
+* WAN (via CDMA/GSM)
+* * IPv4 via DHCP from Carrier, if offered
+* * IPv6 via DHCP from Carrier, if offered
+
 
 ### Credentials (Basic Auth):
 
 username: vzw
 
 password: mbbdiag
+
+### Configuration
+
+Default Administrative Page: [http://192.168.32.2/](http://192.168.32.2/)
+
 
 ### Hidden Areas:
 * [Field Test Data](http://192.168.32.2/fta/index.html?id=SmartMobility&component=PSC&subcomponent=UI&target=UML295_e2e83f71-1386-4b34-907f-65fbb2373f7a&subtarget=&discovery=&url=http://192.168.32.2/engdata)
